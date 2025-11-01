@@ -12,7 +12,7 @@ This project showcases how to design and structure a professional landing page w
 -  Easy to customize colors, spacing, and typography
 -  Perfect for beginners learning Tailwind
 
--   Tech Stack
+   Tech Stack
 
 - HTML5
 - Tailwind CSS
